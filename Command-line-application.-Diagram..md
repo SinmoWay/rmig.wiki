@@ -1,1 +1,1 @@
-![](https://ibb.co/ZHVG84F)
+![](assets/uml_cli.png)
