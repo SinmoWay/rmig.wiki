@@ -1,1 +1,1 @@
-![](assets/uml_cli.png)
+![](uml_cli.png)
